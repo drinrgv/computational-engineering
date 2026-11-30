@@ -1,0 +1,12 @@
+# Minimum cmake version requirement
+cmake_minimum_required(VERSION 3.20)
+
+# Project name and programming language
+project(CFDsolver LANGUAGES CXX)
+
+# The cpp version required
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Define the executable and the source files
+add_executable(main main.cpp)
