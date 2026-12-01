@@ -1,5 +1,5 @@
 # Minimum cmake version requirement
-cmake_minimum_required(VERSION 3.20)
+cmake_minimum_required(VERSION 3.23)
 
 # Project name and programming language
 project(ComputationalEngineering LANGUAGES CXX)
@@ -9,4 +9,16 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # Define the executable and the source files
-add_executable(main src/main.cpp)
+add_executable(main)
+
+add_subdirectory(libs/math)
+
+target_sources(main
+	PRIVATE
+		src/main.cpp
+)
+
+target_link_libraries(main
+	PRIVATE
+		MathLibrary
+)

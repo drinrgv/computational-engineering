@@ -1,6 +1,8 @@
+#include "vector.h"
 #include <iostream>
 
 int main() {
-	std::cout << "Hello World!\n";
+	math::vector3 a{1, 2, 3,};
+	std::cout << a.magnitude();
 	return 0;
 }
