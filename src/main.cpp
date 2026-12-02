@@ -5,12 +5,36 @@ int main() {
 	math::vector3 a{1, 2, 3};
 	math::vector3 b{4, 5, 6};
 
-	std::cout << a.magnitude();
-	std::cout << a.magnitudeSquared();
-	std::cout << a.dot(b);
-	std::cout << a.cross(b);
-	std::cout << b.cross(a);
-	std::cout << a.cross(a);
+	math::vector2 c{1, 2};
+	math::vector2 d{3, 4};
+
+	std::cout << a.magnitude() << '\n';
+	std::cout << a.magnitudeSquared() << '\n';
+	std::cout << a.dot(b) << '\n';
+	std::cout << a.cross(b) << '\n';
+	std::cout << b.cross(a) << '\n';
+	std::cout << a.cross(a) << '\n';
+	std::cout << a.normalized() << '\n';
+	std::cout << a.distance(b) << '\n';
+	std::cout << a.angle(b) << '\n';
+	std::cout << a + b << '\n';
+	std::cout << a - b << '\n';
+	std::cout << a * 2 << '\n';
+	std::cout << a / 2 << '\n';
+
+	std::cout << c.magnitude() << '\n';
+	std::cout << c.magnitudeSquared() << '\n';
+	std::cout << c.dot(d) << '\n';
+	std::cout << c.cross(d) << '\n';
+	std::cout << d.cross(c) << '\n';
+	std::cout << c.cross(d) << '\n';
+	std::cout << c.normalized() << '\n';
+	std::cout << c.distance(d) << '\n';
+	std::cout << c.angle(d) << '\n';
+	std::cout << c + d << '\n';
+	std::cout << c - d << '\n';
+	std::cout << c * 2 << '\n';
+	std::cout << c / 2 << '\n';
 
 	return 0;
 }
