@@ -1,4 +1,6 @@
-#include "vector.h"
+#include "vector2.h"
+#include "vector3.h"
+#include "point2.h"
 #include <iostream>
 
 int main() {
@@ -35,6 +37,8 @@ int main() {
 	std::cout << c - d << '\n';
 	std::cout << c * 2 << '\n';
 	std::cout << c / 2 << '\n';
+	
+	geometry::point2 p{2, 4};
 
 	return 0;
 }

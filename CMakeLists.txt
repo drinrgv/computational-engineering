@@ -12,6 +12,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(main)
 
 add_subdirectory(libs/math)
+add_subdirectory(libs/geometry)
 
 target_sources(main
 	PRIVATE
@@ -21,4 +22,5 @@ target_sources(main
 target_link_libraries(main
 	PRIVATE
 		MathLibrary
+		GeometryLibrary
 )
